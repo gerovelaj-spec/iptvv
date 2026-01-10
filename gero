@@ -1,0 +1,55 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="BALKAN | ALBANIA",--- 🇦🇱 ALBANIA ---
+http://blank
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rf1Vmfs5/Nwsalb.png" group-title="BALKAN | ALBANIA",NEWS 24 ALB
+https://tv.balkanweb.com/news24/livestream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/NQbzLyV/artaalb.jpg" group-title="BALKAN | ALBANIA",ARTA TV
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4GcZTr1/koha.jpg" group-title="BALKAN | ALBANIA",KOHAVISION
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/lj9-pxm-o53-rp0/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/20Gpwbyt/viziyonalb.jpg" group-title="BALKAN | ALBANIA",VIZION PLUS
+https://tringliveviz.akamaized.net/delta/105/out/u/qwaszxerdfcvrtryuy.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Nd7f2QvW/21alb.jpg" group-title="BALKAN | ALBANIA",RTV 21
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/2cz-npl-jfn-9he/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7N8KPCBZ/alb7.jpg" group-title="BALKAN | ALBANIA",TV7
+https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C59CjSZM/a2nws.png" group-title="BALKAN | ALBANIA",A2 NEWS
+https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vC4C1F1f/rtvalb.jpg" group-title="BALKAN | ALBANIA",ARBERIA 1
+https://yayin30.haber100.com/live/rtvarberia/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yDRRMqP/prizeni.jpg" group-title="BALKAN | ALBANIA",TV PRIZRENI
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/5m0-cok-g5z-1xi/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/D2GvNMZ/syrialb.jpg" group-title="BALKAN | ALBANIA",TV SYRI
+https://gjirafa-video-live.gjirafa.net/gjvideo-live/xej-xnb-ba0-kup/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/MDMbdzKG/albmusic.jpg" group-title="BALKAN | MUSIC",ALB MUSIC
+http://albmusic.dyndns.tv:1935/albuk/albmus.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/RkSFfsq7/albuk.jpg" group-title="BALKAN | ALBANIA",ALB UK
+http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nqWcMQ55/tvanews.png" group-title="BALKAN | ALBANIA",TVA NEWS
+https://live.tvanews.com/live/tvanews/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qFm4shqL/topestr.jpg" group-title="BALKAN | MUSIC",TOP ESTRADA
+http://live.topestrada.com/live/topestrada/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qL0jBF6Y/tvshiqponja.jpg" group-title="BALKAN | ALBANIA",SHQIPONJA TV
+https://shiko.shqiponja-tv.com:3941/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S7vytcfQ/opoja.jpg" group-title="BALKAN | ALBANIA",OPOJA TV
+http://ip.opoja.tv:1935/tvopoja/tvopoja/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nNS9rJDg/syrial.png" group-title="BALKAN | ALBANIA",SYRI TIRANA
+https://stream.syritv.al/live/syritv/playlist.m3u8
